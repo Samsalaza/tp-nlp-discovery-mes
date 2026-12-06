@@ -1,0 +1,4 @@
+modelo,WER_global_%,CER_global_%
+Canary-1B-v2,24.32,16.38
+Parakeet-TDT-0.6B-v3,31.17,21.05
+Whisper small,45.88,26.87

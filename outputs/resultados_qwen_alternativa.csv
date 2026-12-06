@@ -1,0 +1,4 @@
+Entrada,Area_MacroF1,Pilar_MacroF1,Tipo_MacroF1,Dig_MacroF1,NER_Exact_F1,NER_Parcial_P,NER_Parcial_R,NER_Parcial_F1
+Whisper small,0.632,0.361,0.575,0.22,0.051,0.091,0.036,0.051
+Canary-1B-v2,0.414,0.334,0.514,0.237,0.0,0.4,0.214,0.279
+GT (Manual),0.448,0.386,0.441,0.304,0.276,0.4,0.429,0.414
